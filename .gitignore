@@ -11,3 +11,4 @@ __pycache__/
 
 # Secrets (API keys) never go on GitHub
 .env
+.vscode/
