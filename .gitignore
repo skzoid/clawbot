@@ -1,0 +1,13 @@
+# Large files: these go to the Hugging Face Hub instead
+data/
+runs/
+*.pt
+
+# Python environment and clutter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (API keys) never go on GitHub
+.env
